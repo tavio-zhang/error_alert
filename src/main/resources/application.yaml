@@ -1,0 +1,32 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: error_alert
+
+  mail:
+    host: smtp.qq.com
+    port: 587
+    username: ${app.mail.from}
+    password: ${app.mail.password}
+    default-encoding: UTF-8
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+          timeout: 30000
+          connectiontimeout: 30000
+          writetimeout: 30000
+
+  config:
+    import: classpath:emailProperties.yaml
+
+logging:
+  level:
+    com.alert.error: DEBUG

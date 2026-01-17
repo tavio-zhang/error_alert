@@ -1,0 +1,7 @@
+app:
+  mail:
+    from: your-email@qq.com          # 你的发件邮箱
+    password: your-smtp-password      # SMTP密码，需要开启SMTP服务
+    default-to: admin@example.com     # 默认收件人
+    subject-prefix: [接口异常报警]     # 邮件主题前缀
+    app-name: error_alert             # 应用名称
